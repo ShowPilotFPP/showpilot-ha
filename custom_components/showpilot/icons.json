@@ -1,0 +1,16 @@
+{
+  "entity": {
+    "select": {
+      "viewer_page": { "default": "mdi:web" }
+    },
+    "sensor": {
+      "now_playing": { "default": "mdi:music" },
+      "up_next": { "default": "mdi:playlist-music" },
+      "viewer_mode": { "default": "mdi:vote" },
+      "viewers": { "default": "mdi:account-group" },
+      "listeners": { "default": "mdi:headphones" },
+      "requests_waiting": { "default": "mdi:tray-full" },
+      "votes": { "default": "mdi:vote" }
+    }
+  }
+}

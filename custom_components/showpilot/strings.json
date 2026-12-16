@@ -1,0 +1,113 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to ShowPilot",
+        "description": "In ShowPilot, open **Settings → Home Assistant** and press **Make a key**. It shows both of these.",
+        "data": {
+          "url": "ShowPilot address",
+          "api_key": "Key"
+        },
+        "data_description": {
+          "url": "The address you open ShowPilot at, with its port if it has one. The address on your own network works best.",
+          "api_key": "Starts with sph_"
+        }
+      },
+      "reconfigure": {
+        "title": "Change the address or key",
+        "description": "Your entities and automations stay as they are.",
+        "data": {
+          "url": "ShowPilot address",
+          "api_key": "Key"
+        },
+        "data_description": {
+          "url": "The address you open ShowPilot at, with its port if it has one.",
+          "api_key": "Starts with sph_"
+        }
+      },
+      "reauth_confirm": {
+        "title": "ShowPilot needs a new key",
+        "description": "ShowPilot doesn't know this key any more; it was probably deleted. In ShowPilot, open **Settings → Home Assistant**, press **Make a key** and enter it here.",
+        "data": {
+          "api_key": "Key"
+        },
+        "data_description": {
+          "api_key": "Starts with sph_"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Can't reach ShowPilot at that address. Check the address and port, and that ShowPilot is running.",
+      "invalid_auth": "ShowPilot doesn't know that key. Make one in ShowPilot under Settings → Home Assistant.",
+      "invalid_url": "That isn't a web address.",
+      "unsupported": "Something answered there, but not a ShowPilot that works with Home Assistant. Check the address, and that ShowPilot is 0.33.288-beta.22 or newer.",
+      "unknown": "Something went wrong. The Home Assistant log has the details."
+    },
+    "abort": {
+      "already_configured": "This ShowPilot is already connected.",
+      "wrong_showpilot": "That's a different ShowPilot. Add it as a new integration instead.",
+      "reauth_successful": "ShowPilot is connected again.",
+      "reconfigure_successful": "Saved."
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "show_started": "Show started",
+      "show_stopped": "Show stopped",
+      "song_started": "A song started",
+      "request_received": "A viewer requested a song",
+      "viewer_page_changed": "Viewer page changed",
+      "player_connected": "Show player connected",
+      "player_disconnected": "Show player disconnected"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "playing": {
+        "name": "Playing"
+      },
+      "show_player": {
+        "name": "Show player"
+      }
+    },
+    "select": {
+      "viewer_page": {
+        "name": "Viewer page"
+      }
+    },
+    "sensor": {
+      "now_playing": {
+        "name": "Now playing"
+      },
+      "up_next": {
+        "name": "Up next"
+      },
+      "viewer_mode": {
+        "name": "Viewer mode",
+        "state": {
+          "voting": "Voting",
+          "jukebox": "Jukebox",
+          "race": "Race",
+          "listen": "Listen only",
+          "off": "Off"
+        }
+      },
+      "viewers": {
+        "name": "Viewers",
+        "unit_of_measurement": "viewers"
+      },
+      "listeners": {
+        "name": "Listeners",
+        "unit_of_measurement": "listeners"
+      },
+      "requests_waiting": {
+        "name": "Requests waiting",
+        "unit_of_measurement": "requests"
+      },
+      "votes": {
+        "name": "Votes this round",
+        "unit_of_measurement": "votes"
+      }
+    }
+  }
+}
